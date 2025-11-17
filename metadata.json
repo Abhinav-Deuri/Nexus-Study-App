@@ -1,0 +1,5 @@
+{
+  "name": "Nexus: Academic Tutor",
+  "description": "An expert academic tutor and study agent that helps students learn by synthesizing information from a provided set of course materials, including textbooks, lecture slides, and handwritten notes. Nexus provides cited, multimodal responses based solely on the uploaded content.",
+  "requestFramePermissions": []
+}
